@@ -15,7 +15,7 @@ On vient pour cela réaliser des histoires dans un espace 3D afin que les joueur
 
 Notre équipe est composée de deux personnes.
 
-Aurore, élève en école d'ingénieur en génie industriel : 
+### Aurore :
 
 Autrice de l'histoire d'Iponia. J me spécialise dans la modélisation 3D et dans l'écriture de différentes histoires. J'ai très peu utilisé l'informatique spatiale dans ma vie. La réalité virtuelle ou augmentée ne fait pas partie ma vie au quotidien, néanmoins j'aimerais intégrer cet aspect dans ma vie professionnel. Voulant devenir ingénieur en automatisme, la réalité augmentée pourrait être un véritable atout dans la conception et le contrôle d'automate et de robot. Mon intérêt pour l'informatique spatiale est de réussir à maitriser sa réalisation pour pouvoir l'intégrer dans le futur à mes projets professionnels.
 
