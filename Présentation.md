@@ -25,9 +25,4 @@ De plus, si on ne parle que de notre projet actuel, aimant écrire des histoires
 
 ***
 
-## Version Alpha : 
-
-### Menu
-
-
 ***
